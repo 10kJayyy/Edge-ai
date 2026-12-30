@@ -1,147 +1,57 @@
-import os, math
-from datetime import datetime, timezone
+import json
+from pathlib import Path
 import pandas as pd
 import streamlit as st
-import yfinance as yf
-import requests
 
-st.set_page_config(page_title="EDGE AI", page_icon="📈", layout="wide")
+st.set_page_config(page_title="EDGE AI",page_icon="📡",layout="wide")
+ROOT=Path(__file__).resolve().parent
+REPORT=ROOT/"reports"/"latest.json"
 st.title("EDGE AI")
-st.caption("Dual-market research dashboard • Recommendations only • C$100 hypothetical capital")
+st.caption("Autonomous market research • Stocks + sports • Recommendations only")
+if not REPORT.exists():
+    st.warning("No automated scan has run yet. The GitHub Actions worker creates the first report after setup or a manual run.")
+    st.stop()
+data=json.loads(REPORT.read_text())
+st.caption("Last completed scan (UTC): "+data.get("scanned_at_utc","unknown"))
+stock_rows=data.get("stocks",[]); sport_rows=data.get("sports",[])
+valid_stocks=[x for x in stock_rows if "score" in x]
+valid_sports=[x for x in sport_rows if "estimated_market_edge_pct" in x]
+strong=[x for x in valid_stocks if x["score"]>=75]
+price_alerts=[x for x in valid_sports if x["estimated_market_edge_pct"]>=2]
+a,b,c,d=st.columns(4)
+a.metric("Stocks scanned",len(stock_rows)); b.metric("Stock watch signals",len(strong)); c.metric("Sports prices compared",len(sport_rows)); d.metric("Sports discrepancies",len(price_alerts))
+st.info("EDGE AI does not place trades or bets. A high score or market-price discrepancy is a research lead, not a validated prediction or guaranteed edge.")
+tabs=st.tabs(["Overview","Stocks","Sports","Scan health","How it works"])
+with tabs[0]:
+    st.subheader("Highest-ranked stock research leads")
+    if strong: st.dataframe(pd.DataFrame(sorted(strong,key=lambda x:x['score'],reverse=True)),use_container_width=True,hide_index=True)
+    else: st.write("No stock signals crossed the current watch threshold.")
+    st.subheader("Sports price discrepancies to review")
+    if price_alerts: st.dataframe(pd.DataFrame(sorted(price_alerts,key=lambda x:x['estimated_market_edge_pct'],reverse=True)),use_container_width=True,hide_index=True)
+    else: st.write("No sports prices crossed the current comparison threshold.")
+with tabs[1]:
+    st.subheader("Stock technical scanner")
+    st.caption("Transparent trend, momentum and RSI scoring. Daily price data may be delayed or revised.")
+    st.dataframe(pd.DataFrame(stock_rows),use_container_width=True,hide_index=True)
+with tabs[2]:
+    st.subheader("Sports bookmaker comparison")
+    st.caption("Compares available head-to-head prices across books and estimates a no-vig market consensus per book. This is not an independent game prediction model.")
+    st.dataframe(pd.DataFrame(sport_rows),use_container_width=True,hide_index=True)
+with tabs[3]:
+    st.subheader("Data and scan health")
+    if data.get("errors"): st.warning("Some sources did not return data:")
+    else: st.success("No source errors reported in the latest run.")
+    for e in data.get("errors",[]): st.write("• "+e)
+    st.write("The scheduled scanner runs in GitHub Actions every 15 minutes. Actual start times can be delayed by GitHub.")
+    for name in ["stocks.csv","sports.csv","history.csv"]:
+        p=ROOT/"reports"/name
+        if p.exists(): st.download_button("Download "+name,p.read_bytes(),file_name=name,mime="text/csv")
+with tabs[4]:
+    st.markdown("""### What the current engine does
+- **Stocks:** calculates RSI(14), 20/50-day moving averages and five-day momentum, then produces a transparent 0–100 technical score.
+- **Sports:** compares head-to-head prices from multiple bookmakers and flags unusually favourable prices versus the average no-vig market estimate.
+- **Alerts:** Telegram notifications are sent for stock scores of 75+ and sports market discrepancies of 2%+.
+- **History:** scan snapshots are committed to the repository by the scheduled worker.
 
-if "paper_log" not in st.session_state:
-    st.session_state.paper_log = []
-
-with st.sidebar:
-    st.header("Settings")
-    refresh = st.selectbox("Browser refresh", ["Off", "1 minute", "5 minutes", "15 minutes"], index=2)
-    tickers_text = st.text_area("Stock tickers", "NVDA, AMZN, GOOGL, MSFT, XEQT.TO")
-    if st.button("Apply watchlist"):
-        st.session_state.tickers = [x.strip().upper() for x in tickers_text.split(",") if x.strip()]
-    st.session_state.setdefault("tickers", ["NVDA", "AMZN", "GOOGL", "MSFT", "XEQT.TO"])
-    st.caption("Sports odds require ODDS_API_KEY from The Odds API.")
-if refresh != "Off":
-    seconds = {"1 minute":60, "5 minutes":300, "15 minutes":900}[refresh]
-    st.markdown(f'<meta http-equiv="refresh" content="{seconds}">', unsafe_allow_html=True)
-
-overview, stocks, sports, tracker, notes = st.tabs(["Overview", "Stocks", "Sports", "Paper tracker", "Method"])
-
-with overview:
-    a,b,c = st.columns(3)
-    a.metric("Hypothetical capital", "C$100")
-    b.metric("Paper entries", len(st.session_state.paper_log))
-    c.metric("Execution", "Manual approval")
-    st.info("Research only. EDGE AI does not place trades or bets and cannot guarantee profit.")
-    st.write("Use the scanners to review data, investigate candidates, then record hypothetical entries in the paper tracker.")
-
-def stock_scan(tickers):
-    rows=[]
-    for ticker in tickers:
-        try:
-            h=yf.Ticker(ticker).history(period="3mo", interval="1d", auto_adjust=True)
-            if h.empty or len(h)<20:
-                rows.append({"Ticker":ticker,"Status":"Insufficient data"}); continue
-            close=h.Close.dropna()
-            last=float(close.iloc[-1]); prev=float(close.iloc[-2])
-            sma20=float(close.tail(20).mean())
-            sma50=float(close.tail(50).mean()) if len(close)>=50 else None
-            diff=close.diff()
-            gain=diff.clip(lower=0).rolling(14).mean().iloc[-1]
-            loss=(-diff.clip(upper=0)).rolling(14).mean().iloc[-1]
-            rsi=100-(100/(1+(gain/loss))) if loss and not pd.isna(loss) else 100.0
-            score=50+(12 if last>sma20 else -8)
-            if sma50 is not None: score += 10 if sma20>sma50 else -8
-            score += 8 if 45<=rsi<=65 else (-5 if rsi>75 or rsi<25 else 0)
-            score += 5 if last>prev else -3
-            rows.append({"Ticker":ticker,"Last":last,"1D %":(last/prev-1)*100,"RSI14":rsi,
-                         "SMA20":sma20,"SMA50":sma50,"Heuristic score":max(0,min(100,score))})
-        except Exception as e:
-            rows.append({"Ticker":ticker,"Status":str(e)[:90]})
-    return pd.DataFrame(rows)
-
-with stocks:
-    st.subheader("Stock scanner")
-    st.caption("Daily history via yfinance; may be delayed, incomplete or revised.")
-    if st.button("Scan stock watchlist", type="primary"):
-        with st.spinner("Fetching available market history..."):
-            st.session_state.stock_data=stock_scan(st.session_state.tickers)
-    if "stock_data" in st.session_state:
-        st.dataframe(st.session_state.stock_data, use_container_width=True, hide_index=True)
-        st.caption("The score is a simple technical heuristic, not a validated forecast or investment recommendation.")
-    else: st.info("Press Scan stock watchlist to retrieve data.")
-
-def fetch_odds(key, sport):
-    url=f"https://api.the-odds-api.com/v4/sports/{sport}/odds"
-    r=requests.get(url,params={"apiKey":key,"regions":"us,us2,uk,eu,au","markets":"h2h","oddsFormat":"decimal"},timeout=20)
-    r.raise_for_status()
-    return r.json(), r.headers
-
-with sports:
-    st.subheader("Sports odds")
-    st.caption("Odds provider: The Odds API. Coverage and request limits depend on your subscription.")
-    key=os.getenv("ODDS_API_KEY","")
-    choices={"All upcoming (provider default)":"upcoming","NBA":"basketball_nba","WNBA":"basketball_wnba",
-             "NHL":"icehockey_nhl","NFL":"americanfootball_nfl","MLB":"baseball_mlb",
-             "English Premier League":"soccer_epl","UEFA Champions League":"soccer_uefa_champs_league",
-             "ATP tennis":"tennis_atp","WTA tennis":"tennis_wta"}
-    league=st.selectbox("League",list(choices))
-    if not key: st.warning("Set the ODDS_API_KEY environment variable to enable live odds.")
-    if st.button("Fetch bookmaker odds",type="primary",disabled=not bool(key)):
-        try:
-            events,headers=fetch_odds(key,choices[league]); rows=[]
-            for event in events:
-                for book in event.get("bookmakers",[]):
-                    for market in book.get("markets",[]):
-                        if market.get("key")=="h2h":
-                            for outcome in market.get("outcomes",[]):
-                                odds=float(outcome["price"])
-                                rows.append({"Event":f'{event.get("away_team")} @ {event.get("home_team")}',
-                                    "Start UTC":event.get("commence_time"),"Bookmaker":book.get("title"),
-                                    "Selection":outcome.get("name"),"Decimal odds":odds,
-                                    "Break-even %":100/odds})
-            st.session_state.odds_data=pd.DataFrame(rows)
-            st.session_state.odds_remaining=headers.get("x-requests-remaining","Unknown")
-        except Exception as e: st.error(f"Odds request failed: {e}")
-    if "odds_data" in st.session_state:
-        st.caption("API requests remaining: "+str(st.session_state.odds_remaining))
-        st.dataframe(st.session_state.odds_data,use_container_width=True,hide_index=True)
-    st.markdown("#### Value calculator")
-    x,y=st.columns(2)
-    with x: odds=st.number_input("Decimal odds",min_value=1.01,value=2.10,step=.01)
-    with y: prob=st.number_input("Your estimated win probability (%)",min_value=.1,max_value=99.9,value=52.0,step=.5)
-    edge=prob/100-1/odds
-    ev=(prob/100)*(odds-1)-(1-prob/100)
-    st.metric("Probability edge",f"{edge*100:+.2f} percentage points")
-    st.metric("Expected return per C$1",f"C${ev:+.3f}")
-    st.caption("Only meaningful if your probability estimate is well-calibrated; positive estimated value is not guaranteed profit.")
-
-with tracker:
-    st.subheader("Paper tracker")
-    with st.form("entry"):
-        market=st.selectbox("Market",["Stock","Sports"])
-        selection=st.text_input("Ticker / event / selection")
-        price=st.number_input("Entry price or decimal odds",min_value=.0001,value=2.0,format="%.4f")
-        stake=st.number_input("Hypothetical stake (CAD)",min_value=1.0,max_value=100.0,value=10.0)
-        reason=st.text_input("Reason")
-        if st.form_submit_button("Log hypothetical entry"):
-            st.session_state.paper_log.append({"Logged UTC":datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"),
-                "Market":market,"Selection":selection,"Entry":price,"Stake CAD":stake,"Reason":reason,"Status":"Open"})
-    if st.session_state.paper_log:
-        df=pd.DataFrame(st.session_state.paper_log)
-        st.dataframe(df,use_container_width=True,hide_index=True)
-        st.download_button("Download CSV",df.to_csv(index=False).encode(), "edge_ai_paper_log.csv","text/csv")
-        if st.button("Clear paper log"):
-            st.session_state.paper_log=[]; st.rerun()
-    else: st.info("No paper entries yet. This first version keeps entries for the current browser session; download the CSV to save them.")
-
-with notes:
-    st.subheader("Method and limitations")
-    st.markdown("""
-**Stocks:** RSI(14), 20-day and 50-day moving averages, and one-day price movement feed a transparent heuristic score. It is not a trained or backtested model.
-
-**Sports:** Displays bookmaker head-to-head odds and break-even probabilities. This first version does not predict game outcomes; you enter your own probability in the value calculator.
-
-**Continuous monitoring:** Browser refresh works only while the page is open. Reliable 24/7 monitoring needs a hosted scheduled backend and persistent database.
-
-**Safety:** No brokerage or sportsbook connection, no automated execution, no guaranteed profit. Validate any strategy out of sample and account for spreads, fees, bookmaker margin and taxes.
-""")
+### Limitations
+These are quantitative screening rules, not a trained predictive model. Market consensus can be wrong; book coverage and odds availability vary. Stock data from yfinance can be delayed or incomplete. Never treat a signal as a guaranteed profit or an instruction to bet or invest.""")
