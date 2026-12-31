@@ -164,9 +164,11 @@ def send_telegram(messages):
     token = os.getenv("TELEGRAM_BOT_TOKEN")
     chat = os.getenv("TELEGRAM_CHAT_ID")
 
-    if not token or not chat or not messages:
-        return "Telegram not configured or no new alerts"
+    if not token or not chat:
+    return "Telegram credentials missing"
 
+if not messages:
+    return "Telegram configured; no new alerts"
     url = f"https://api.telegram.org/bot{token}/sendMessage"
 
     try:
