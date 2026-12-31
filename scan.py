@@ -210,9 +210,21 @@ def main():
             key="stock:"+s["ticker"]+":"+str(s["score"])
             if key not in seen: alerts.append(f"EDGE AI STOCK WATCH\n{s['ticker']} score {s['score']}/100; price {s['price']}; RSI {s['rsi14']}. Review the setup; not a buy instruction."); new_ids.append(key)
     for s in sports:
+
+    for s in sports:
         if s.get("estimated_market_edge_pct",0)>=2:
             key="sports:"+hashlib.sha1((s["event"]+s["selection"]+str(s["best_decimal_odds"])).encode()).hexdigest()
-            if key not in seen: alerts.append(f"EDGE AI SPORTS PRICE ALERT\n{s['event']} — {s['selection']}\nBest odds {s['best_decimal_odds']} at {s['best_bookmaker']}\nMarket-based estimated edge {s['estimated_market_edge_pct']}%. Compare lines and verify event details; not a betting instruction."); new_ids.append(key)
+            if key not in seen:
+                alerts.append(
+                    f"EDGE AI SPORTS RECOMMENDATION\n"
+                    f"{s['event']} — {s['selection']}\n"
+                    f"Estimated probability: {s['market_fair_probability_pct']}%\n"
+                    f"Best odds: {s['best_decimal_odds']} at {s['best_bookmaker']}\n"
+                    f"Estimated market edge: {s['estimated_market_edge_pct']}%\n"
+                    f"Compare odds before considering a bet."
+                )
+                new_ids.append(key)
+
     status=send_telegram(alerts)
     state["sent"]=(list(seen)+new_ids)[-1000:]
     state_path.write_text(json.dumps(state,indent=2))
