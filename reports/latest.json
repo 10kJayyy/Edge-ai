@@ -1,0 +1,95 @@
+{
+  "scanned_at_utc": "2026-12-31T00:12:42+00:00",
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "price": 136.67,
+      "day_change_pct": -2.46,
+      "rsi14": 53.3,
+      "sma20": 135.525,
+      "sma50": 162.4408,
+      "momentum_5d_pct": 1.29,
+      "score": 68,
+      "signal": "Watch"
+    },
+    {
+      "ticker": "AMZN",
+      "price": 271.84,
+      "day_change_pct": -0.78,
+      "rsi14": 67.7,
+      "sma20": 261.9155,
+      "sma50": 258.7514,
+      "momentum_5d_pct": -0.36,
+      "score": 69,
+      "signal": "Watch"
+    },
+    {
+      "ticker": "GOOGL",
+      "price": 282.05,
+      "day_change_pct": -1.23,
+      "rsi14": 49.6,
+      "sma20": 282.0735,
+      "sma50": 288.9497,
+      "momentum_5d_pct": -2.71,
+      "score": 35,
+      "signal": "Watch"
+    },
+    {
+      "ticker": "MSFT",
+      "price": 462.17,
+      "day_change_pct": 0.07,
+      "rsi14": 52.5,
+      "sma20": 453.243,
+      "sma50": 490.9226,
+      "momentum_5d_pct": 0.71,
+      "score": 68,
+      "signal": "Watch"
+    },
+    {
+      "ticker": "XEQT.TO",
+      "price": 44.36,
+      "day_change_pct": -0.96,
+      "rsi14": 51.9,
+      "sma20": 44.0485,
+      "sma50": 44.3724,
+      "momentum_5d_pct": 0.11,
+      "score": 68,
+      "signal": "Watch"
+    },
+    {
+      "ticker": "SPY",
+      "price": 729.61,
+      "day_change_pct": -0.9,
+      "rsi14": 53.3,
+      "sma20": 721.2623,
+      "sma50": 734.6559,
+      "momentum_5d_pct": 0.12,
+      "score": 68,
+      "signal": "Watch"
+    },
+    {
+      "ticker": "QQQ",
+      "price": 669.63,
+      "day_change_pct": -0.75,
+      "rsi14": 56.7,
+      "sma20": 658.4854,
+      "sma50": 669.1764,
+      "momentum_5d_pct": 0.07,
+      "score": 68,
+      "signal": "Watch"
+    }
+  ],
+  "sports": [],
+  "errors": [
+    "basketball_nba: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/basketball_nba/odds?apiKey=Retrieves+sports+odds&re",
+    "basketball_wnba: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/basketball_wnba/odds?apiKey=Retrieves+sports+odds&r",
+    "americanfootball_nfl: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/americanfootball_nfl/odds?apiKey=Retrieves+sports+o",
+    "baseball_mlb: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/baseball_mlb/odds?apiKey=Retrieves+sports+odds&regi",
+    "icehockey_nhl: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/icehockey_nhl/odds?apiKey=Retrieves+sports+odds&reg",
+    "soccer_epl: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/soccer_epl/odds?apiKey=Retrieves+sports+odds&region",
+    "soccer_uefa_champs_league: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/soccer_uefa_champs_league/odds?apiKey=Retrieves+spo",
+    "tennis_atp: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/tennis_atp/odds?apiKey=Retrieves+sports+odds&region",
+    "tennis_wta: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/tennis_wta/odds?apiKey=Retrieves+sports+odds&region"
+  ],
+  "disclaimer": "Research signals only. Scores and market-edge estimates are not validated forecasts or guaranteed profitable opportunities."
+}
