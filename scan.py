@@ -53,7 +53,7 @@ def fetch_sports(key):
                 url,
                 params={
                     "apiKey":key,
-                    "regions":"us,us2,uk,eu,au",
+                    "regions":"us",
                     "markets":"h2h",
                     "oddsFormat":"decimal"
                 },
