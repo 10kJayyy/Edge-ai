@@ -5,13 +5,13 @@ from pathlib import Path
 import requests
 import pandas as pd
 import yfinance as yf
-
+from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent
 REPORTS = ROOT / "reports"
 REPORTS.mkdir(exist_ok=True)
 WATCHLIST = [x.strip().upper() for x in os.getenv("STOCK_TICKERS", "NVDA,AMZN,GOOGL,MSFT,XEQT.TO,SPY,QQQ").split(",") if x.strip()]
 SPORTS = [x.strip() for x in os.getenv("SPORT_KEYS", "basketball_nba,basketball_wnba,americanfootball_nfl,baseball_mlb,icehockey_nhl,soccer_epl,soccer_uefa_champs_league,tennis_atp,tennis_wta").split(",") if x.strip()]
-
+EDMONTON = ZoneInfo("America/Edmonton")
 
 def stock_scan():
     out=[]
@@ -37,34 +37,125 @@ def stock_scan():
     return out
 
 
+
 def fetch_sports(key):
     out=[]; errors=[]
-    if not key: return out,["ODDS_API_KEY is not configured"]
+    if not key:
+        return out,["ODDS_API_KEY is not configured"]
+
+    now = datetime.now(EDMONTON)
+
     for sport in SPORTS:
         try:
             url=f"https://api.the-odds-api.com/v4/sports/{sport}/odds"
-            res=requests.get(url,params={"apiKey":key,"regions":"us,us2,uk,eu,au","markets":"h2h","oddsFormat":"decimal"},timeout=25)
-            if res.status_code==404: continue
+
+            res=requests.get(
+                url,
+                params={
+                    "apiKey":key,
+                    "regions":"us,us2,uk,eu,au",
+                    "markets":"h2h",
+                    "oddsFormat":"decimal"
+                },
+                timeout=25
+            )
+
+            if res.status_code==404:
+                continue
+
             res.raise_for_status()
+
             for event in res.json():
+
+                start=datetime.fromisoformat(
+                    event["commence_time"].replace("Z","+00:00")
+                )
+
+                local_start=start.astimezone(EDMONTON)
+
+                # Only today's upcoming games in Alberta.
+                if local_start.date()!=now.date():
+                    continue
+
+                if start<=now:
+                    continue
+
                 event_name=f"{event.get('away_team','Away')} @ {event.get('home_team','Home')}"
                 by_outcome={}
+
                 for book in event.get("bookmakers",[]):
-                    market=next((m for m in book.get("markets",[]) if m.get("key")=="h2h"),None)
-                    if not market: continue
-                    prices={o.get("name"):float(o["price"]) for o in market.get("outcomes",[]) if float(o.get("price",0))>1}
-                    if len(prices)<2: continue
+                    market=next(
+                        (m for m in book.get("markets",[]) if m.get("key")=="h2h"),
+                        None
+                    )
+
+                    if not market:
+                        continue
+
+                    prices={
+                        o.get("name"):float(o["price"])
+                        for o in market.get("outcomes",[])
+                        if float(o.get("price",0))>1
+                    }
+
+                    if len(prices)<2:
+                        continue
+
                     raw={n:1/p for n,p in prices.items()}
                     total=sum(raw.values())
+
                     for name,price in prices.items():
-                        by_outcome.setdefault(name,[]).append({"book":book.get("title","Book"),"price":price,"fair_prob":raw[name]/total})
+                        by_outcome.setdefault(name,[]).append({
+                            "book":book.get("title","Book"),
+                            "price":price,
+                            "fair_prob":raw[name]/total
+                        })
+
                 for selection,quotes in by_outcome.items():
-                    if len(quotes)<2: continue
+
+                    if len(quotes)<2:
+                        continue
+
+                    # Average market probability.
                     fair=sum(q["fair_prob"] for q in quotes)/len(quotes)
-                    best=max(quotes,key=lambda q:q["price"])
+
+                    probability=fair*100
+
+                    # Only show probabilities between 45% and 75%.
+                    if not 45<=probability<=75:
+                        continue
+
+                    # Only recommend prices from bet365 or FanDuel.
+                    preferred=[
+                        q for q in quotes
+                        if "bet365" in q["book"].lower()
+                        or "fanduel" in q["book"].lower()
+                    ]
+
+                    if not preferred:
+                        continue
+
+                    best=max(preferred,key=lambda q:q["price"])
+
                     edge=(fair*best["price"]-1)*100
-                    out.append({"sport":sport,"event":event_name,"start_utc":event.get("commence_time"),"selection":selection,"best_bookmaker":best["book"],"best_decimal_odds":round(best["price"],3),"market_fair_probability_pct":round(fair*100,1),"estimated_market_edge_pct":round(edge,2),"books_compared":len(quotes),"signal":"Price discrepancy to review" if edge>=2 else "No clear discrepancy"})
-        except Exception as e: errors.append(f"{sport}: {str(e)[:130]}")
+
+                    out.append({
+                        "sport":sport,
+                        "event":event_name,
+                        "start_utc":event.get("commence_time"),
+                        "selection":selection,
+                        "best_bookmaker":best["book"],
+                        "best_decimal_odds":round(best["price"],3),
+                        "market_fair_probability_pct":round(probability,1),
+                        "estimated_market_edge_pct":round(edge,2),
+                        "books_compared":len(quotes),
+                        "preferred_books_compared":len(preferred),
+                        "signal":"Qualified: 45-75% probability"
+                    })
+
+        except Exception as e:
+            errors.append(f"{sport}: {str(e)[:130]}")
+
     out.sort(key=lambda x:x["estimated_market_edge_pct"],reverse=True)
     return out,errors
 
