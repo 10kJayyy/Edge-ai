@@ -6,3 +6,205 @@ time_utc,market,item,score_or_edge,signal
 2026-12-31T00:12:42+00:00,stock,XEQT.TO,68,Watch
 2026-12-31T00:12:42+00:00,stock,SPY,68,Watch
 2026-12-31T00:12:42+00:00,stock,QQQ,68,Watch
+2026-12-31T04:11:46+00:00,stock,NVDA,68.0,Watch
+2026-12-31T04:11:46+00:00,stock,AMZN,69.0,Watch
+2026-12-31T04:11:46+00:00,stock,GOOGL,35.0,Watch
+2026-12-31T04:11:46+00:00,stock,MSFT,68.0,Watch
+2026-12-31T04:11:46+00:00,stock,XEQT.TO,68.0,Watch
+2026-12-31T04:11:46+00:00,stock,SPY,68.0,Watch
+2026-12-31T04:11:46+00:00,stock,QQQ,68.0,Watch
+2026-12-31T04:11:46+00:00,sports,Seattle Kraken @ Vancouver Canucks - Seattle Kraken,84.2,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Philadelphia 76ers @ Phoenix Suns - Phoenix Suns,76.19,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,LASK @ Real Madrid - LASK,63.63,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Toronto Maple Leafs @ Los Angeles Kings - Los Angeles Kings,51.95,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Philadelphia 76ers @ Phoenix Suns - Philadelphia 76ers,48.83,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,ŠK Slovan Bratislava @ Lille - ŠK Slovan Bratislava,30.8,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Carolina Hurricanes @ Detroit Red Wings - Detroit Red Wings,27.08,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Manchester City @ RC Lens - RC Lens,26.42,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Ipswich Town @ Arsenal - Ipswich Town,24.17,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,St Louis Blues @ Vegas Golden Knights - St Louis Blues,24.15,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Pittsburgh Penguins @ Ottawa Senators - Pittsburgh Penguins,23.04,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Philadelphia Eagles @ San Francisco 49ers - Philadelphia Eagles,21.99,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,New York Rangers @ Dallas Stars - New York Rangers,21.7,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Montréal Canadiens @ Tampa Bay Lightning - Montréal Canadiens,21.3,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Montréal Canadiens @ Tampa Bay Lightning - Tampa Bay Lightning,20.86,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Buffalo Bills @ Miami Dolphins - Miami Dolphins,20.21,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Washington Capitals @ Columbus Blue Jackets - Columbus Blue Jackets,19.74,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Winnipeg Jets @ Calgary Flames - Calgary Flames,18.94,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Colorado Avalanche @ Utah Mammoth - Utah Mammoth,18.12,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Napoli @ Sabah FK - Sabah FK,17.34,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Colorado Avalanche @ Utah Mammoth - Colorado Avalanche,16.56,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,LASK @ Real Madrid - Draw,16.48,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,New York Rangers @ Dallas Stars - Dallas Stars,16.22,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Washington Capitals @ Columbus Blue Jackets - Washington Capitals,16.09,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,ŠK Slovan Bratislava @ Lille - Draw,16.04,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Winnipeg Jets @ Calgary Flames - Winnipeg Jets,15.95,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,St Louis Blues @ Vegas Golden Knights - Vegas Golden Knights,15.3,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Coventry City @ Liverpool - Coventry City,15.23,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Carolina Hurricanes @ Detroit Red Wings - Carolina Hurricanes,12.53,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Pittsburgh Penguins @ Ottawa Senators - Ottawa Senators,12.29,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Seattle Kraken @ Vancouver Canucks - Vancouver Canucks,11.96,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Baltimore Ravens @ Cincinnati Bengals - Baltimore Ravens,11.15,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Milwaukee Bucks @ Atlanta Hawks - Milwaukee Bucks,10.53,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Los Angeles Lakers @ New Orleans Pelicans - New Orleans Pelicans,9.78,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Los Angeles Clippers @ Cleveland Cavaliers - Los Angeles Clippers,9.51,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Ipswich Town @ Arsenal - Draw,9.26,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Kansas City Chiefs @ Los Angeles Chargers - Los Angeles Chargers,9.12,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,San Antonio Spurs @ Charlotte Hornets - Charlotte Hornets,6.51,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Barcelona @ Sporting Lisbon - Sporting Lisbon,6.37,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Everton @ Leeds United - Everton,6.0,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,New York Knicks @ Utah Jazz - New York Knicks,5.83,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Seattle Kraken @ Vancouver Canucks - Draw,5.71,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Fulham @ Nottingham Forest - Fulham,5.2,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Brentford @ Arsenal - Brentford,5.2,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,New York Knicks @ Utah Jazz - Utah Jazz,4.83,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Coventry City @ Liverpool - Draw,4.67,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Club Brugge @ VfB Stuttgart - Club Brugge,4.43,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Seattle Seahawks @ Carolina Panthers - Carolina Panthers,4.07,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Crystal Palace @ Brentford - Crystal Palace,4.04,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Bournemouth @ Brighton and Hove Albion - Bournemouth,4.01,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Slavia Praha @ Porto - Slavia Praha,3.98,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Manchester United @ Brighton and Hove Albion - Manchester United,3.97,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Washington Commanders @ Jacksonville Jaguars - Washington Commanders,3.82,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Shakhtar Donetsk @ RB Leipzig - Shakhtar Donetsk,3.74,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Indianapolis Colts @ Cleveland Browns - Indianapolis Colts,3.49,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Brooklyn Nets @ Sacramento Kings - Sacramento Kings,3.46,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Hull City @ Sunderland - Hull City,3.19,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Villarreal @ Fenerbahce - Draw,3.14,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,AS Roma @ AEK Athens - AEK Athens,3.04,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Toronto Maple Leafs @ Los Angeles Kings - Toronto Maple Leafs,2.98,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Arsenal @ Real Betis - Real Betis,2.97,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Las Vegas Raiders @ Arizona Cardinals - Arizona Cardinals,2.94,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,PSV Eindhoven @ Viking FK - Viking FK,2.63,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Carolina Hurricanes @ Detroit Red Wings - Draw,2.51,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Napoli @ Sabah FK - Draw,2.44,Price discrepancy to review
+2026-12-31T04:11:46+00:00,sports,Hull City @ Nottingham Forest - Hull City,1.91,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Feyenoord @ Galatasaray - Feyenoord,1.81,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Paris Saint Germain @ Como - Como,1.78,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Detroit Lions @ Chicago Bears - Detroit Lions,1.76,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,PSV Eindhoven @ Viking FK - PSV Eindhoven,1.76,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,New York Rangers @ Dallas Stars - Draw,1.7,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Pittsburgh Steelers @ Tennessee Titans - Tennessee Titans,1.64,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Tottenham Hotspur @ Manchester City - Draw,1.64,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Tottenham Hotspur @ Manchester City - Tottenham Hotspur,1.57,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Denver Nuggets @ Minnesota Timberwolves - Minnesota Timberwolves,1.41,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Fulham @ Nottingham Forest - Draw,1.25,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Newcastle United @ Chelsea - Draw,1.24,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Borussia Dortmund @ Aston Villa - Borussia Dortmund,1.2,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Denver Broncos @ New England Patriots - New England Patriots,1.15,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Manchester United @ Brighton and Hove Albion - Draw,1.13,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Feyenoord @ Galatasaray - Draw,1.11,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Liverpool @ Sunderland - Draw,1.1,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Toronto Maple Leafs @ Los Angeles Kings - Draw,0.98,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Colorado Avalanche @ Utah Mammoth - Draw,0.94,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Atlético Madrid @ Bodø/Glimt - Draw,0.89,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Liverpool @ Sunderland - Sunderland,0.85,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Atlético Madrid @ Bodø/Glimt - Bodø/Glimt,0.78,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,New York Giants @ Dallas Cowboys - New York Giants,0.63,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Hull City @ Nottingham Forest - Draw,0.57,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Arsenal @ Real Betis - Draw,0.57,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Pittsburgh Penguins @ Ottawa Senators - Draw,0.5,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Minnesota Vikings @ New York Jets - New York Jets,0.49,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Liverpool @ Inter Milan - Liverpool,0.45,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,New Orleans Saints @ Atlanta Falcons - New Orleans Saints,0.44,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Everton @ Leeds United - Draw,0.42,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Houston Texans @ Green Bay Packers - Houston Texans,0.4,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,PSV Eindhoven @ Viking FK - Draw,0.34,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Atlético Madrid @ Bodø/Glimt - Atlético Madrid,0.28,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Houston Rockets @ Golden State Warriors - Golden State Warriors,0.21,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Brentford @ Arsenal - Draw,0.03,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Shakhtar Donetsk @ RB Leipzig - Draw,0.03,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Tottenham Hotspur @ Fulham - Fulham,-0.01,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Houston Rockets @ Golden State Warriors - Houston Rockets,-0.16,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Aston Villa @ Bournemouth - Aston Villa,-0.16,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Hull City @ Sunderland - Draw,-0.17,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Crystal Palace @ Brentford - Brentford,-0.22,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Montréal Canadiens @ Tampa Bay Lightning - Draw,-0.35,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Crystal Palace @ Brentford - Draw,-0.36,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Bournemouth @ Brighton and Hove Albion - Draw,-0.36,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Slavia Praha @ Porto - Draw,-0.38,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Villarreal @ Fenerbahce - Fenerbahce,-0.47,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Club Brugge @ VfB Stuttgart - Draw,-0.53,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Villarreal @ Fenerbahce - Villarreal,-0.55,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,St Louis Blues @ Vegas Golden Knights - Draw,-0.56,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Newcastle United @ Chelsea - Newcastle United,-0.56,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Bayern Munich @ Manchester United - Draw,-0.6,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Coventry City @ Ipswich Town - Coventry City,-0.63,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Paris Saint Germain @ Como - Draw,-0.67,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Aston Villa @ Everton - Draw,-0.69,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Winnipeg Jets @ Calgary Flames - Draw,-0.7,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Los Angeles Rams @ Tampa Bay Buccaneers - Tampa Bay Buccaneers,-0.73,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Los Angeles Rams @ Tampa Bay Buccaneers - Los Angeles Rams,-0.75,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Minnesota Vikings @ New York Jets - Minnesota Vikings,-0.76,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Chelsea @ Crystal Palace - Crystal Palace,-0.76,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Orlando Magic @ Indiana Pacers - Indiana Pacers,-0.79,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Chelsea @ Crystal Palace - Draw,-0.86,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Tottenham Hotspur @ Fulham - Draw,-1.06,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Aston Villa @ Bournemouth - Bournemouth,-1.07,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Coventry City @ Ipswich Town - Draw,-1.12,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Denver Broncos @ New England Patriots - Denver Broncos,-1.15,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Aston Villa @ Everton - Aston Villa,-1.16,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Manchester City @ Leeds United - Leeds United,-1.16,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,AS Roma @ AEK Athens - Draw,-1.2,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Miami Heat @ Oklahoma City Thunder - Miami Heat,-1.21,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Orlando Magic @ Indiana Pacers - Orlando Magic,-1.25,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,New Orleans Saints @ Atlanta Falcons - Atlanta Falcons,-1.26,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Manchester City @ Leeds United - Draw,-1.33,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Newcastle United @ Chelsea - Chelsea,-1.34,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Manchester City @ RC Lens - Draw,-1.43,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Washington Commanders @ Jacksonville Jaguars - Jacksonville Jaguars,-1.44,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Bayern Munich @ Manchester United - Bayern Munich,-1.52,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Feyenoord @ Galatasaray - Galatasaray,-1.54,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Barcelona @ Sporting Lisbon - Barcelona,-1.55,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Aston Villa @ Bournemouth - Draw,-1.56,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Brooklyn Nets @ Sacramento Kings - Brooklyn Nets,-1.62,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Houston Texans @ Green Bay Packers - Green Bay Packers,-1.64,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Liverpool @ Inter Milan - Draw,-1.64,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Manchester United @ Brighton and Hove Albion - Brighton and Hove Albion,-1.67,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Denver Nuggets @ Minnesota Timberwolves - Denver Nuggets,-1.68,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Indianapolis Colts @ Cleveland Browns - Cleveland Browns,-1.79,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Detroit Lions @ Chicago Bears - Chicago Bears,-1.79,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,New York Giants @ Dallas Cowboys - Dallas Cowboys,-1.86,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Hull City @ Sunderland - Sunderland,-1.86,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Washington Capitals @ Columbus Blue Jackets - Draw,-1.9,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Pittsburgh Steelers @ Tennessee Titans - Pittsburgh Steelers,-1.91,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Miami Heat @ Oklahoma City Thunder - Oklahoma City Thunder,-1.94,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Tottenham Hotspur @ Manchester City - Manchester City,-1.94,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Borussia Dortmund @ Aston Villa - Aston Villa,-1.95,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Barcelona @ Sporting Lisbon - Draw,-1.96,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Manchester City @ Leeds United - Manchester City,-2.01,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Aston Villa @ Everton - Everton,-2.04,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Arsenal @ Real Betis - Arsenal,-2.15,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Coventry City @ Ipswich Town - Ipswich Town,-2.18,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Chelsea @ Crystal Palace - Chelsea,-2.2,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Borussia Dortmund @ Aston Villa - Draw,-2.3,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,AS Roma @ AEK Athens - AS Roma,-2.35,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Kansas City Chiefs @ Los Angeles Chargers - Kansas City Chiefs,-2.36,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Las Vegas Raiders @ Arizona Cardinals - Las Vegas Raiders,-2.39,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Club Brugge @ VfB Stuttgart - VfB Stuttgart,-2.41,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Tottenham Hotspur @ Fulham - Tottenham Hotspur,-2.5,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Fulham @ Nottingham Forest - Nottingham Forest,-2.53,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Bayern Munich @ Manchester United - Manchester United,-2.53,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Philadelphia Eagles @ San Francisco 49ers - San Francisco 49ers,-2.54,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Everton @ Leeds United - Leeds United,-2.6,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Hull City @ Nottingham Forest - Nottingham Forest,-2.6,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Seattle Seahawks @ Carolina Panthers - Seattle Seahawks,-2.61,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Coventry City @ Liverpool - Liverpool,-2.77,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Shakhtar Donetsk @ RB Leipzig - RB Leipzig,-2.8,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Baltimore Ravens @ Cincinnati Bengals - Cincinnati Bengals,-2.82,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Buffalo Bills @ Miami Dolphins - Buffalo Bills,-2.82,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Bournemouth @ Brighton and Hove Albion - Brighton and Hove Albion,-2.83,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,San Antonio Spurs @ Charlotte Hornets - San Antonio Spurs,-2.95,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Milwaukee Bucks @ Atlanta Hawks - Atlanta Hawks,-3.01,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Los Angeles Clippers @ Cleveland Cavaliers - Cleveland Cavaliers,-3.06,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Liverpool @ Sunderland - Liverpool,-3.1,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Liverpool @ Inter Milan - Inter Milan,-3.1,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Ipswich Town @ Arsenal - Arsenal,-3.3,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Slavia Praha @ Porto - Porto,-3.31,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Paris Saint Germain @ Como - Paris Saint Germain,-3.36,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Brentford @ Arsenal - Arsenal,-3.69,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Los Angeles Lakers @ New Orleans Pelicans - Los Angeles Lakers,-3.9,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,ŠK Slovan Bratislava @ Lille - Lille,-4.5,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,LASK @ Real Madrid - Real Madrid,-4.52,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Napoli @ Sabah FK - Napoli,-5.16,No clear discrepancy
+2026-12-31T04:11:46+00:00,sports,Manchester City @ RC Lens - Manchester City,-5.83,No clear discrepancy
