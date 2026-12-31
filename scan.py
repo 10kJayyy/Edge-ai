@@ -70,13 +70,31 @@ def fetch_sports(key):
 
 
 def send_telegram(messages):
-    token=os.getenv("TELEGRAM_BOT_TOKEN"); chat=os.getenv("TELEGRAM_CHAT_ID")
-    if not token or not chat or not messages: return "not configured or no new alerts"
-    url=f"https://api.telegram.org/bot{token}/sendMessage"
-    for msg in messages:
-        requests.post(url,json={"chat_id":chat,"text":msg,"disable_web_page_preview":True},timeout=20).raise_for_status()
-    return f"sent {len(messages)} alert(s)"
+    token = os.getenv("TELEGRAM_BOT_TOKEN")
+    chat = os.getenv("TELEGRAM_CHAT_ID")
 
+    if not token or not chat or not messages:
+        return "Telegram not configured or no new alerts"
+
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+
+    try:
+        for msg in messages:
+            response = requests.post(
+                url,
+                json={
+                    "chat_id": chat,
+                    "text": msg,
+                    "disable_web_page_preview": True
+                },
+                timeout=20
+            )
+            response.raise_for_status()
+
+        return f"Sent {len(messages)} alert(s)"
+
+    except requests.RequestException as e:
+        return f"Telegram temporarily unavailable: {type(e).__name__}"
 
 def main():
     now=datetime.now(timezone.utc).isoformat(timespec="seconds")
