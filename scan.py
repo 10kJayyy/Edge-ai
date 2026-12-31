@@ -209,7 +209,6 @@ def main():
         if s.get("score",0)>=75:
             key="stock:"+s["ticker"]+":"+str(s["score"])
             if key not in seen: alerts.append(f"EDGE AI STOCK WATCH\n{s['ticker']} score {s['score']}/100; price {s['price']}; RSI {s['rsi14']}. Review the setup; not a buy instruction."); new_ids.append(key)
-    for s in sports:
 
     for s in sports:
         if s.get("estimated_market_edge_pct",0)>=2:
