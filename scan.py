@@ -213,7 +213,7 @@ def main():
             if key not in seen: alerts.append(f"EDGE AI STOCK WATCH\n{s['ticker']} score {s['score']}/100; price {s['price']}; RSI {s['rsi14']}. Review the setup; not a buy instruction."); new_ids.append(key)
 
     for s in sports:
-        if s.get("estimated_market_edge_pct",0)>=2:
+        if 55 <= s.get("market_fair_probability_pct",0) <= 100:
             key="sports:"+hashlib.sha1((s["event"]+s["selection"]+str(s["best_decimal_odds"])).encode()).hexdigest()
             if key not in seen:
                 alerts.append(
