@@ -293,3 +293,21 @@ time_utc,market,item,score_or_edge,signal
 2026-12-31T20:50:41+00:00,sports,Colorado Avalanche @ Utah Mammoth - Utah Mammoth,-4.62,Qualified: 45-75% probability
 2026-12-31T20:50:41+00:00,sports,Miami Heat @ Oklahoma City Thunder - Oklahoma City Thunder,-4.79,Qualified: 45-75% probability
 2026-12-31T20:50:41+00:00,sports,New York Knicks @ Phoenix Suns - Phoenix Suns,-5.18,Qualified: 45-75% probability
+2027-01-01T08:00:03+00:00,stock,NVDA,55.0,Watch
+2027-01-01T08:00:03+00:00,stock,AMZN,61.0,Watch
+2027-01-01T08:00:03+00:00,stock,GOOGL,35.0,Watch
+2027-01-01T08:00:03+00:00,stock,MSFT,55.0,Watch
+2027-01-01T08:00:03+00:00,stock,XEQT.TO,68.0,Watch
+2027-01-01T08:00:03+00:00,stock,SPY,55.0,Watch
+2027-01-01T08:00:03+00:00,stock,QQQ,55.0,Watch
+2027-01-01T08:00:03+00:00,sports,Philadelphia Flyers @ San Jose Sharks - San Jose Sharks,-3.02,Qualified: 45-75% probability
+2027-01-01T08:00:03+00:00,sports,Florida Panthers @ Nashville Predators - Florida Panthers,-3.42,Qualified: 45-75% probability
+2027-01-01T08:00:03+00:00,sports,New Jersey Devils @ Anaheim Ducks - New Jersey Devils,-3.87,Qualified: 45-75% probability
+2027-01-01T08:00:03+00:00,sports,Minnesota Wild @ Pittsburgh Penguins - Minnesota Wild,-3.96,Qualified: 45-75% probability
+2027-01-01T08:00:03+00:00,sports,Boston Celtics @ Utah Jazz - Boston Celtics,-4.64,Qualified: 45-75% probability
+2027-01-01T08:00:03+00:00,sports,Los Angeles Clippers @ Toronto Raptors - Toronto Raptors,-4.88,Qualified: 45-75% probability
+2027-01-01T08:00:03+00:00,sports,Boston Bruins @ Chicago Blackhawks - Boston Bruins,-4.9,Qualified: 45-75% probability
+2027-01-01T08:00:03+00:00,sports,Florida Panthers @ Nashville Predators - Nashville Predators,-5.46,Qualified: 45-75% probability
+2027-01-01T08:00:03+00:00,sports,Philadelphia Flyers @ San Jose Sharks - Philadelphia Flyers,-5.47,Qualified: 45-75% probability
+2027-01-01T08:00:03+00:00,sports,Orlando Magic @ Detroit Pistons - Detroit Pistons,-5.66,Qualified: 45-75% probability
+2027-01-01T08:00:03+00:00,sports,Everton @ Leeds United - Leeds United,-6.27,Qualified: 45-75% probability
