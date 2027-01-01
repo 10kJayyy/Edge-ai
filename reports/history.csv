@@ -327,3 +327,13 @@ time_utc,market,item,score_or_edge,signal
 2027-01-01T19:56:08+00:00,sports,Philadelphia Flyers @ San Jose Sharks - Philadelphia Flyers,-4.87,Qualified: 45-75% probability
 2027-01-01T19:56:08+00:00,sports,Everton @ Leeds United - Leeds United,-5.46,Qualified: 45-75% probability
 2027-01-01T19:56:08+00:00,sports,Boston Bruins @ Chicago Blackhawks - Boston Bruins,-6.34,Qualified: 45-75% probability
+2027-01-01T21:14:05+00:00,stock,NVDA,55.0,Watch
+2027-01-01T21:14:05+00:00,stock,AMZN,61.0,Watch
+2027-01-01T21:14:05+00:00,stock,GOOGL,35.0,Watch
+2027-01-01T21:14:05+00:00,stock,MSFT,55.0,Watch
+2027-01-01T21:14:05+00:00,stock,XEQT.TO,68.0,Watch
+2027-01-01T21:14:05+00:00,stock,SPY,55.0,Watch
+2027-01-01T21:14:05+00:00,stock,QQQ,55.0,Watch
+2027-01-01T21:14:05+00:00,sports,Orlando Magic @ Detroit Pistons - Detroit Pistons,-2.8,Qualified: 45-75% probability
+2027-01-01T21:14:05+00:00,sports,Minnesota Wild @ Pittsburgh Penguins - Minnesota Wild,-5.27,Qualified: 45-75% probability
+2027-01-01T21:14:05+00:00,sports,Boston Celtics @ Utah Jazz - Boston Celtics,-5.76,Qualified: 45-75% probability
