@@ -337,3 +337,12 @@ time_utc,market,item,score_or_edge,signal
 2027-01-01T21:14:05+00:00,sports,Orlando Magic @ Detroit Pistons - Detroit Pistons,-2.8,Qualified: 45-75% probability
 2027-01-01T21:14:05+00:00,sports,Minnesota Wild @ Pittsburgh Penguins - Minnesota Wild,-5.27,Qualified: 45-75% probability
 2027-01-01T21:14:05+00:00,sports,Boston Celtics @ Utah Jazz - Boston Celtics,-5.76,Qualified: 45-75% probability
+2027-01-02T00:00:10+00:00,stock,NVDA,55.0,Watch
+2027-01-02T00:00:10+00:00,stock,AMZN,61.0,Watch
+2027-01-02T00:00:10+00:00,stock,GOOGL,35.0,Watch
+2027-01-02T00:00:10+00:00,stock,MSFT,55.0,Watch
+2027-01-02T00:00:10+00:00,stock,XEQT.TO,68.0,Watch
+2027-01-02T00:00:10+00:00,stock,SPY,55.0,Watch
+2027-01-02T00:00:10+00:00,stock,QQQ,55.0,Watch
+2027-01-02T00:00:10+00:00,sports,Orlando Magic @ Detroit Pistons - Detroit Pistons,-4.06,Qualified: 45-75% probability
+2027-01-02T00:00:10+00:00,sports,Boston Celtics @ Utah Jazz - Boston Celtics,-6.15,Qualified: 45-75% probability
