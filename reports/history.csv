@@ -346,3 +346,42 @@ time_utc,market,item,score_or_edge,signal
 2027-01-02T00:00:10+00:00,stock,QQQ,55.0,Watch
 2027-01-02T00:00:10+00:00,sports,Orlando Magic @ Detroit Pistons - Detroit Pistons,-4.06,Qualified: 45-75% probability
 2027-01-02T00:00:10+00:00,sports,Boston Celtics @ Utah Jazz - Boston Celtics,-6.15,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,stock,NVDA,55.0,Watch
+2027-01-02T07:38:34+00:00,stock,AMZN,61.0,Watch
+2027-01-02T07:38:34+00:00,stock,GOOGL,35.0,Watch
+2027-01-02T07:38:34+00:00,stock,MSFT,55.0,Watch
+2027-01-02T07:38:34+00:00,stock,XEQT.TO,68.0,Watch
+2027-01-02T07:38:34+00:00,stock,SPY,55.0,Watch
+2027-01-02T07:38:34+00:00,stock,QQQ,55.0,Watch
+2027-01-02T07:38:34+00:00,sports,Minnesota Timberwolves @ Indiana Pacers - Minnesota Timberwolves,-0.66,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,New Jersey Devils @ Los Angeles Kings - New Jersey Devils,-1.88,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Montréal Canadiens @ Florida Panthers - Montréal Canadiens,-2.68,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Brooklyn Nets @ Golden State Warriors - Golden State Warriors,-3.46,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Dallas Mavericks @ Atlanta Hawks - Atlanta Hawks,-3.5,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Buffalo Sabres @ Tampa Bay Lightning - Tampa Bay Lightning,-3.6,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Cleveland Cavaliers @ Charlotte Hornets - Cleveland Cavaliers,-3.7,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Los Angeles Lakers @ Chicago Bulls - Los Angeles Lakers,-3.74,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Boston Celtics @ Portland Trail Blazers - Portland Trail Blazers,-3.75,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Boston Celtics @ Portland Trail Blazers - Boston Celtics,-3.83,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Ottawa Senators @ Washington Capitals - Ottawa Senators,-3.96,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Vancouver Canucks @ Utah Mammoth - Utah Mammoth,-4.01,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Edmonton Oilers @ Detroit Red Wings - Edmonton Oilers,-4.08,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,New York Islanders @ Seattle Kraken - New York Islanders,-4.1,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Washington Commanders @ Jacksonville Jaguars - Jacksonville Jaguars,-4.26,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Ottawa Senators @ Washington Capitals - Washington Capitals,-4.28,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Toronto Maple Leafs @ San Jose Sharks - Toronto Maple Leafs,-4.31,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,New York Islanders @ Seattle Kraken - Seattle Kraken,-4.43,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,New York Knicks @ Denver Nuggets - Denver Nuggets,-4.49,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Crystal Palace @ Brentford - Brentford,-4.58,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Calgary Flames @ Winnipeg Jets - Winnipeg Jets,-4.68,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Colorado Avalanche @ Vegas Golden Knights - Colorado Avalanche,-4.82,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,St Louis Blues @ Minnesota Wild - Minnesota Wild,-4.9,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Buffalo Sabres @ Tampa Bay Lightning - Buffalo Sabres,-5.17,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Chicago Blackhawks @ Dallas Stars - Dallas Stars,-5.21,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Fulham @ Nottingham Forest - Nottingham Forest,-5.41,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Boston Bruins @ Columbus Blue Jackets - Columbus Blue Jackets,-5.5,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Miami Heat @ New Orleans Pelicans - Miami Heat,-5.63,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Montréal Canadiens @ Florida Panthers - Florida Panthers,-6.05,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,New Jersey Devils @ Los Angeles Kings - Los Angeles Kings,-6.61,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Manchester United @ Brighton and Hove Albion - Brighton and Hove Albion,-6.78,Qualified: 45-75% probability
+2027-01-02T07:38:34+00:00,sports,Hull City @ Sunderland - Sunderland,-7.1,Qualified: 45-75% probability
